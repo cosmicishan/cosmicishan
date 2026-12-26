@@ -1,39 +1,55 @@
-<h1 align="center">Hi 👋, I'm Ishan Purohit</h1>
-<h3 align="center">A passionate AI/ML developer from India, pursuing a BS in Data Science at IIT Madras. I’m deeply interested in computer vision and NLP, actively seeking hackathon opportunities, having led teams in 5, and looking to contribute to impactful research.</h3>
+<div align="center">
 
-- 👯 I’m looking to collaborate on **Any research-oriented work, particularly in areas that push the boundaries of innovation and discovery.**
+# Hi, I'm Ishan Purohit 👋
 
-- 👨‍💻 My Portfolio [Click Here](https://cosmicishan.github.io/portfolio/)
+**AI/ML Researcher · LLM Reasoning · Symbolic Planning**
 
-- 📫 How to reach me **ipurohit7654@gmail.com**
+BS in Data Science and Applications at IIT Madras  
+Research Intern with the HAILS Group · CeRAI, IIT Madras
 
-- 📄 Know about my experiences [Click Here](https://drive.google.com/drive/folders/1uPP3yo0_u6V80ASBIWNztgfJPqnhexpj?usp=drive_link)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-315b66?style=flat-square)](https://cosmicishan.github.io/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-315b66?style=flat-square)](https://scholar.google.com/citations?view_op=list_works&hl=en&user=DcZOKrUAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-315b66?style=flat-square)](https://www.linkedin.com/in/ishan-purohit-713b05343/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-315b66?style=flat-square)](mailto:ipurohit765@gmail.com)
 
-- ⚡ Fun fact **I am drawn to the profound and the infinite. I find solace in deep conversations that stir the soul, and my heart beats for philosophy, religion, spirituality, and poetry—the timeless realms where meaning and mystery converge.**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/cosmic_ishan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="cosmic_ishan" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/@ishanpurohit9762" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@ishanpurohit9762" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+### About
 
+I study how language models reason, plan, and behave—and how training can make them more reliable on structured tasks.
 
+- Researching **LLM reasoning, instruction tuning, post-training, and symbolic planning**
+- Pursuing a **BS in Data Science and Applications** at IIT Madras
+- Research Intern at the **HAILS Group, Center for Responsible AI (CeRAI), IIT Madras**
+- Contributed dataset tasks to **Super-NaturalInstructions** (EMNLP 2022)
+- Led teams at five hackathons; open to research collaborations and interesting projects
 
+### Research interests
 
-<!--
-**cosmicishan/cosmicishan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`Large Language Models` · `Reasoning` · `Instruction Tuning` · `Post-Training` · `Symbolic Planning` · `Reliability`
 
-Here are some ideas to get you started:
+### Papers & contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning**  
+Recent paper on LLM planning · 2025  
+[arXiv:2509.13351](https://arxiv.org/abs/2509.13351) · [PDF](https://arxiv.org/pdf/2509.13351)
+
+**Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks**  
+Dataset contributor · EMNLP 2022  
+[Paper](https://arxiv.org/abs/2204.07705) · [ACL Anthology](https://aclanthology.org/2022.emnlp-main.340/)
+
+### Beyond research
+
+I enjoy strategy games, Korean survival shows, and philosophy—especially the questions that make you think long after the conversation ends.
+
+### Find me around the web
+
+[Portfolio](https://cosmicishan.github.io/) ·
+[CV](https://drive.google.com/drive/folders/1uPP3yo0_u6V80ASBIWNztgfJPqnhexpj?usp=drive_link) ·
+[GitHub](https://github.com/cosmicishan) ·
+[Hugging Face](https://huggingface.co/cosmicishan) ·
+[Kaggle](https://www.kaggle.com/ishanpurohit) ·
+[YouTube](https://www.youtube.com/@cosmic_ishan) ·
+[Email](mailto:ipurohit765@gmail.com)
